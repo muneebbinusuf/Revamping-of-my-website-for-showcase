@@ -1,0 +1,6 @@
+{
+  "name": "NIT Srinagar Website Revamp",
+  "description": "Interactive homepage and navigation architecture prototype for the revamp of the National Institute of Technology Srinagar website (nitsri.ac.in).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
